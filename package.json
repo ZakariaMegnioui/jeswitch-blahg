@@ -3,12 +3,13 @@
 	"version": "0.0.6",
 	"private": true,
 	"scripts": {
-		"dev": "npx tinacms dev -c \"astro dev\"",
-		"start": "astro dev",
-		"build": "tinacms build && astro build",
-		"preview": "astro preview",
-		"astro": "astro"
-	},
+			"dev": "npx tinacms dev -c \"astro dev\"",
+			"start": "astro dev",
+			"build": "tinacms build && astro build",
+			"build:astro": "astro build",
+			"preview": "astro preview",
+			"astro": "astro"
+		},
 	"devDependencies": {
 		"@astrojs/rss": "^4.0.18",
 		"@astrojs/sitemap": "^3.7.3",
